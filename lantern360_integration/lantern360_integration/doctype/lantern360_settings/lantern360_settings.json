@@ -1,0 +1,142 @@
+{
+    "actions": [],
+    "allow_rename": 0,
+    "creation": "2026-03-28 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "base_url",
+        "admin_email",
+        "admin_password",
+        "sb_tokens",
+        "access_token",
+        "token_expiry",
+        "sb_config",
+        "enable_realtime_sync",
+        "enable_attendance_sync",
+        "cb_config",
+        "erp_api_key",
+        "leave_config_sb",
+        "enable_leave_sync",
+        "leave_status_callback_url",
+        "allowed_leave_types",
+        "hr_employee_codes"
+    ],
+    "fields": [
+        {
+            "default": "https://api.lantern360.in",
+            "fieldname": "base_url",
+            "fieldtype": "Data",
+            "label": "Lantern360 Base URL",
+            "reqd": 1
+        },
+        {
+            "default": "team.lantern360@gmail.com",
+            "fieldname": "admin_email",
+            "fieldtype": "Data",
+            "label": "Admin Email",
+            "reqd": 1
+        },
+        {
+            "fieldname": "admin_password",
+            "fieldtype": "Password",
+            "label": "Admin Password",
+            "reqd": 1
+        },
+        {
+            "fieldname": "sb_tokens",
+            "fieldtype": "Section Break",
+            "label": "Token Management"
+        },
+        {
+            "fieldname": "access_token",
+            "fieldtype": "Small Text",
+            "label": "Access Token",
+            "read_only": 1
+        },
+        {
+            "fieldname": "token_expiry",
+            "fieldtype": "Datetime",
+            "label": "Token Expiry",
+            "read_only": 1
+        },
+        {
+            "fieldname": "sb_config",
+            "fieldtype": "Section Break",
+            "label": "Sync Configuration"
+        },
+        {
+            "default": "1",
+            "fieldname": "enable_realtime_sync",
+            "fieldtype": "Check",
+            "label": "Enable Real-time Sync"
+        },
+        {
+            "default": "1",
+            "fieldname": "enable_attendance_sync",
+            "fieldtype": "Check",
+            "label": "Enable Attendance Sync"
+        },
+        {
+            "fieldname": "cb_config",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "erp_api_key",
+            "fieldtype": "Data",
+            "label": "ERP Attendance API Key"
+        },
+        {
+            "fieldname": "leave_config_sb",
+            "fieldtype": "Section Break",
+            "label": "Leave Integration Settings"
+        },
+        {
+            "default": "1",
+            "fieldname": "enable_leave_sync",
+            "fieldtype": "Check",
+            "label": "Enable Leave Sync"
+        },
+        {
+            "default": "https://api.lantern360.in/api/leave/status-update",
+            "fieldname": "leave_status_callback_url",
+            "fieldtype": "Data",
+            "label": "Leave Status Callback URL"
+        },
+        {
+            "default": "Casual Leave\nSick Leave\nLeave Without Pay\nCompensatory Off",
+            "fieldname": "allowed_leave_types",
+            "fieldtype": "Small Text",
+            "label": "Allowed Leave Types"
+        },
+        {
+            "description": "Newline-separated Employee codes who have HR-scope access (view/approve/reject/cancel/modify any leave). Used by list_leaves_hr, approve, reject, cancel, modify endpoints.",
+            "fieldname": "hr_employee_codes",
+            "fieldtype": "Small Text",
+            "label": "HR Employee Codes"
+        }
+    ],
+    "issingle": 1,
+    "links": [],
+    "modified": "2026-03-28 10:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Lantern360 Integration",
+    "name": "Lantern360 Settings",
+    "naming_rule": "Expression (old style)",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "print": 1,
+            "read": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "creation",
+    "sort_order": "DESC",
+    "track_changes": 1
+}

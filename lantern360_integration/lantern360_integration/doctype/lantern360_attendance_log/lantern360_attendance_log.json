@@ -1,0 +1,117 @@
+{
+    "actions": [],
+    "autoname": "format:LAL-{####}",
+    "creation": "2026-03-28 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "employee_code",
+        "employee",
+        "action",
+        "timestamp",
+        "cb_location",
+        "location",
+        "latitude",
+        "longitude",
+        "sb_processing",
+        "erpnext_checkin",
+        "processing_status",
+        "error_message"
+    ],
+    "fields": [
+        {
+            "fieldname": "employee_code",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Employee Code",
+            "reqd": 1
+        },
+        {
+            "fieldname": "employee",
+            "fieldtype": "Link",
+            "label": "Employee",
+            "options": "Employee"
+        },
+        {
+            "fieldname": "action",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Action",
+            "options": "check_in\ncheck_out",
+            "reqd": 1
+        },
+        {
+            "fieldname": "timestamp",
+            "fieldtype": "Datetime",
+            "in_list_view": 1,
+            "label": "Timestamp",
+            "reqd": 1
+        },
+        {
+            "fieldname": "cb_location",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "location",
+            "fieldtype": "Data",
+            "label": "Location"
+        },
+        {
+            "fieldname": "latitude",
+            "fieldtype": "Float",
+            "label": "Latitude"
+        },
+        {
+            "fieldname": "longitude",
+            "fieldtype": "Float",
+            "label": "Longitude"
+        },
+        {
+            "fieldname": "sb_processing",
+            "fieldtype": "Section Break",
+            "label": "Processing"
+        },
+        {
+            "fieldname": "erpnext_checkin",
+            "fieldtype": "Link",
+            "label": "ERPNext Checkin Reference",
+            "options": "Employee Checkin"
+        },
+        {
+            "default": "Pending",
+            "fieldname": "processing_status",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Processing Status",
+            "options": "Pending\nProcessed\nFailed",
+            "reqd": 1
+        },
+        {
+            "fieldname": "error_message",
+            "fieldtype": "Small Text",
+            "label": "Error Message"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-28 10:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Lantern360 Integration",
+    "name": "Lantern360 Attendance Log",
+    "naming_rule": "Expression (old style)",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "print": 1,
+            "read": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "creation",
+    "sort_order": "DESC",
+    "track_changes": 0
+}

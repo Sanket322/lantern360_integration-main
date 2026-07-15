@@ -1,0 +1,107 @@
+{
+    "actions": [],
+    "autoname": "format:LSL-{####}",
+    "creation": "2026-03-28 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "log_type",
+        "status",
+        "employee_code",
+        "employee",
+        "lantern360_user_id",
+        "synced_at",
+        "sb_payload",
+        "request_payload",
+        "response_payload",
+        "sb_error",
+        "error_message"
+    ],
+    "fields": [
+        {
+            "fieldname": "log_type",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Log Type",
+            "options": "Employee Sync\nAttendance Sync\nBulk Sync\nToken Refresh\nLeave Balance Check\nLeave Apply\nLeave Cancel\nLeave Status Callback\nZone Sync",
+            "reqd": 1
+        },
+        {
+            "fieldname": "status",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Status",
+            "options": "Success\nFailed\nPending",
+            "reqd": 1
+        },
+        {
+            "fieldname": "employee_code",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Employee Code"
+        },
+        {
+            "fieldname": "employee",
+            "fieldtype": "Link",
+            "label": "Employee",
+            "options": "Employee"
+        },
+        {
+            "fieldname": "lantern360_user_id",
+            "fieldtype": "Data",
+            "label": "Lantern360 User ID"
+        },
+        {
+            "fieldname": "synced_at",
+            "fieldtype": "Datetime",
+            "label": "Synced At"
+        },
+        {
+            "fieldname": "sb_payload",
+            "fieldtype": "Section Break",
+            "label": "Payload Details"
+        },
+        {
+            "fieldname": "request_payload",
+            "fieldtype": "Code",
+            "label": "Request Payload"
+        },
+        {
+            "fieldname": "response_payload",
+            "fieldtype": "Code",
+            "label": "Response Payload"
+        },
+        {
+            "fieldname": "sb_error",
+            "fieldtype": "Section Break",
+            "label": "Error Details"
+        },
+        {
+            "fieldname": "error_message",
+            "fieldtype": "Small Text",
+            "label": "Error Message"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-28 10:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Lantern360 Integration",
+    "name": "Lantern360 Sync Log",
+    "naming_rule": "Expression (old style)",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "print": 1,
+            "read": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "creation",
+    "sort_order": "DESC",
+    "track_changes": 0
+}
